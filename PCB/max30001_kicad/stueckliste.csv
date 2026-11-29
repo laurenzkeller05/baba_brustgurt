@@ -9,6 +9,13 @@ R4;1k pulsfest;Resistor_SMD:R_0603_1608Metric;ESD: fuer 8 kV Surge spezifiziert 
 C2;47nF C0G;Capacitor_SMD:C_0805_2012Metric;DC-Block Stromquelle (Pflicht)
 C4;10pF C0G;Capacitor_SMD:C_0402_1005Metric;EMI Gleichtakt
 C5;47pF C0G;Capacitor_SMD:C_0402_1005Metric;EMI differenziell
+JP1;2/4 Elektroden;Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm;"1-2: 2 Elektroden; 2-3: 4 Elektroden"
+JP2;2/4 Elektroden;Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm;"1-2: 2 Elektroden; 2-3: 4 Elektroden"
+J2;Stromelektroden (4EL);Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;"Nur 4-Elektroden-Betrieb; beruehrungssichere Buchse waehlen"
+R6;200R pulsfest;Resistor_SMD:R_0603_1608Metric;Stromelektrode
+R7;1k pulsfest;Resistor_SMD:R_0603_1608Metric;Stromelektrode
+R8;200R pulsfest;Resistor_SMD:R_0603_1608Metric;Stromelektrode
+R9;1k pulsfest;Resistor_SMD:R_0603_1608Metric;Stromelektrode
 U1;MAX30001CWV+;max30001:BGA30N50P5X6_274X292X69N;Pads und Loetstoppmaske pruefen
 C6;1uF X7R 25V;Capacitor_SMD:C_0603_1608Metric;EKG-Hochpass 0,5 Hz
 C7;1uF X7R;Capacitor_SMD:C_0603_1608Metric;
@@ -27,6 +34,28 @@ C17;100nF;Capacitor_SMD:C_0402_1005Metric;an Y1
 U2;XIAO ESP32S3;noch zuzuweisen;"Footprint aus Seeed-Bibliothek; Padnummern pruefen. LiPo an BAT-Pads des XIAO"
 C19;10uF;Capacitor_SMD:C_0805_2012Metric;an U2 Pin 3V3
 C20;100nF;Capacitor_SMD:C_0402_1005Metric;an U2 Pin 3V3
+J3;IMU LSM6DSOX;Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal;Adafruit 4438, I2C 0x6A
+J4;GPS PA1010D;Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal;Adafruit 4415
+J5;Akkustand MAX17048;Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal;Adafruit 5580, I2C 0x36
 U4;TPS7A2018PDBV;Package_TO_SOT_SMD:SOT-23-5;
 C23;1uF;Capacitor_SMD:C_0603_1608Metric;U4 Eingang
 C24;1uF;Capacitor_SMD:C_0603_1608Metric;U4 Ausgang
+K1;AQY221N2S;noch zuzuweisen;"Panasonic PhotoMOS SOP4; Pinbelegung und Footprint mit Datenblatt pruefen"
+R10;390R;Resistor_SMD:R_0402_1005Metric;LED-Strom K1, ca. 5 mA
+JP3;TEST offen;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;Ueberbrueckt die Sperre! Nur Test ohne Person
+K2;AQY221N2S;noch zuzuweisen;"Panasonic PhotoMOS SOP4; Pinbelegung und Footprint mit Datenblatt pruefen"
+R11;390R;Resistor_SMD:R_0402_1005Metric;LED-Strom K2, ca. 5 mA
+JP4;TEST offen;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;Ueberbrueckt die Sperre! Nur Test ohne Person
+K3;AQY221N2S;noch zuzuweisen;"Panasonic PhotoMOS SOP4; Pinbelegung und Footprint mit Datenblatt pruefen"
+R12;390R;Resistor_SMD:R_0402_1005Metric;LED-Strom K3, ca. 5 mA
+JP5;TEST offen;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;Ueberbrueckt die Sperre! Nur Test ohne Person
+K4;AQY221N2S;noch zuzuweisen;"Panasonic PhotoMOS SOP4; Pinbelegung und Footprint mit Datenblatt pruefen"
+R13;390R;Resistor_SMD:R_0402_1005Metric;LED-Strom K4, ca. 5 mA
+JP6;TEST offen;Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm;Ueberbrueckt die Sperre! Nur Test ohne Person
+R14;1k;Resistor_SMD:R_0402_1005Metric;Anzeige-LED
+D1;LED Elektroden freigegeben;LED_SMD:LED_0603_1608Metric;Zeigt nur die Ansteuerung, nicht den Kontaktzustand
+R15;100k;Resistor_SMD:R_0402_1005Metric;Gate Q2 Pull-up
+Q2;BSS138;Package_TO_SOT_SMD:SOT-23;"schaltet die LEDs; Pinbelegung pruefen"
+R16;100k;Resistor_SMD:R_0402_1005Metric;Spannungsteiler USB
+R17;220k;Resistor_SMD:R_0402_1005Metric;Spannungsteiler USB / Pull-down
+Q3;BSS138;Package_TO_SOT_SMD:SOT-23;"USB erkannt: sperrt Q2; Pinbelegung pruefen"

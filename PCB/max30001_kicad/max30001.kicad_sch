@@ -12943,7 +12943,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SOP4_AQY221N2S_P2.54mm.petty:SOP4_AQY221N2S_P2.54mm"
 			(at 116.84 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13567,9 +13567,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "New_XIAO_Series_Footprints.petty:XIAO_ESP32S3_FlexyPin"
 			(at 15.24 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13680,7 +13679,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SOP4_AQY221N2S_P2.54mm.petty:SOP4_AQY221N2S_P2.54mm"
 			(at 116.84 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -14368,7 +14367,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SOP4_AQY221N2S_P2.54mm.petty:SOP4_AQY221N2S_P2.54mm"
 			(at 116.84 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -19535,7 +19534,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SOP4_AQY221N2S_P2.54mm.petty:SOP4_AQY221N2S_P2.54mm"
 			(at 116.84 132.08 0)
 			(hide yes)
 			(show_name no)

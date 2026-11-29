@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "max")(type "KiCad")(uri "${KIPRJMOD}/max.kicad_sym")(options "")(descr "Symbole MAX30001-Projekt"))
+)

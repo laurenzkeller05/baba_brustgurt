@@ -1,5 +1,6 @@
-# MAX30001 + XIAO ESP32S3: Schaltplanentwurf Rev 0.4 (ungetestet)
-Öffnen: max30001.kicad_pro (Format KiCad 8). Die Verbindungen laufen über Netzlabels.
+# MAX30001 + XIAO ESP32S3: Schaltplanentwurf Rev 0.5 (ungetestet)
+Öffnen: max30001.kicad_pro (Format KiCad 8). Rev 0.5: gezeichnete Leitungen. Einige Verbindungen zwischen den Blöcken laufen über gleichnamige Labels
+(LED_A1 bis LED_A4, LED_K, USB_5V) und Versorgungssymbole (GND, +3V3, +1V8). Verbindungen wie in Rev 0.4.
 
 ## Sicherheit
 - Kein Medizinprodukt, keine geprüfte Patiententrennung.

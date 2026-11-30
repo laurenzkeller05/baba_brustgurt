@@ -4806,7 +4806,7 @@
 			)
 			(symbol "K1_1_1"
 				(pin passive line
-					(at -7.11 -6.35 90)
+					(at -6.35 -6.35 90)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -4824,7 +4824,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.11 -6.35 90)
+					(at 6.35 -6.35 90)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -4957,7 +4957,7 @@
 			)
 			(symbol "K2_1_1"
 				(pin passive line
-					(at -7.11 -6.35 90)
+					(at -6.35 -6.35 90)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -4975,7 +4975,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.11 -6.35 90)
+					(at 6.35 -6.35 90)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -5108,7 +5108,7 @@
 			)
 			(symbol "K3_1_1"
 				(pin passive line
-					(at -7.11 -6.35 90)
+					(at -6.35 -6.35 90)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -5126,7 +5126,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.11 -6.35 90)
+					(at 6.35 -6.35 90)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -5259,7 +5259,7 @@
 			)
 			(symbol "K4_1_1"
 				(pin passive line
-					(at -7.11 -6.35 90)
+					(at -6.35 -6.35 90)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -5277,7 +5277,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.11 -6.35 90)
+					(at 6.35 -6.35 90)
 					(length 2.54)
 					(name "K"
 						(effects
@@ -9037,7 +9037,7 @@
 	)
 	(text "Elektroden-Frontend mit USB-Sperre (K1-K4) und 2/4-Elektroden-Wahl"
 		(exclude_from_sim no)
-		(at 134.874 17.272 0)
+		(at 133.604 19.558 0)
 		(effects
 			(font
 				(size 2.5 2.5)
@@ -9103,7 +9103,7 @@
 	)
 	(text "JP1/JP2: 1-2 = 2 Elektroden, 2-3 = 4 Elektroden.  JP3-JP6 am Menschen IMMER OFFEN."
 		(exclude_from_sim no)
-		(at 135.382 21.082 0)
+		(at 133.604 25.148 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -9238,7 +9238,7 @@
 		(uuid "9de7f8af-2455-41bf-9f3a-275d60ab909c")
 	)
 	(junction
-		(at 365.76 149.86)
+		(at 365.76 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0d51f13-170a-4110-b97b-78162e1fbfa8")
@@ -9407,7 +9407,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 144.78) (xy 314.96 154.94)
+			(xy 314.96 144.78) (xy 314.96 153.67)
 		)
 		(stroke
 			(width 0)
@@ -9417,7 +9417,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 154.94) (xy 365.76 154.94)
+			(xy 361.95 153.67) (xy 365.76 153.67)
 		)
 		(stroke
 			(width 0)
@@ -9627,7 +9627,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.95 77.47) (xy 123.95 80.01)
+			(xy 123.19 77.47) (xy 123.19 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9857,16 +9857,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 139.7) (xy 365.76 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ca42fa-1985-40da-9028-fd385315f702")
-	)
-	(wire
-		(pts
 			(xy 459.74 132.08) (xy 459.74 182.88)
 		)
 		(stroke
@@ -9897,7 +9887,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.95 179.07) (xy 123.95 181.61)
+			(xy 123.19 179.07) (xy 123.19 181.61)
 		)
 		(stroke
 			(width 0)
@@ -9917,7 +9907,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 149.86) (xy 365.76 149.86)
+			(xy 361.95 148.59) (xy 365.76 148.59)
 		)
 		(stroke
 			(width 0)
@@ -9937,7 +9927,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 167.64) (xy 365.76 167.64)
+			(xy 361.95 166.37) (xy 365.76 166.37)
 		)
 		(stroke
 			(width 0)
@@ -10057,7 +10047,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.95 36.83) (xy 123.95 39.37)
+			(xy 123.19 36.83) (xy 123.19 39.37)
 		)
 		(stroke
 			(width 0)
@@ -10217,6 +10207,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 166.37) (xy 365.76 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76e1c4f9-5b2b-45af-8413-4a6d0ce59019")
+	)
+	(wire
+		(pts
 			(xy 162.56 132.08) (xy 172.72 132.08)
 		)
 		(stroke
@@ -10244,6 +10244,16 @@
 			(type default)
 		)
 		(uuid "780cdc01-c7ae-406e-8370-3614321ecea9")
+	)
+	(wire
+		(pts
+			(xy 365.76 139.7) (xy 365.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79bba594-9496-4dce-a7b0-11e934450261")
 	)
 	(wire
 		(pts
@@ -10347,7 +10357,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.95 138.43) (xy 123.95 140.97)
+			(xy 123.19 138.43) (xy 123.19 140.97)
 		)
 		(stroke
 			(width 0)
@@ -10407,7 +10417,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.73 36.83) (xy 109.73 39.37)
+			(xy 110.49 36.83) (xy 110.49 39.37)
 		)
 		(stroke
 			(width 0)
@@ -10527,7 +10537,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 154.94) (xy 328.93 154.94)
+			(xy 314.96 153.67) (xy 331.47 153.67)
 		)
 		(stroke
 			(width 0)
@@ -10727,7 +10737,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.73 77.47) (xy 109.73 80.01)
+			(xy 110.49 77.47) (xy 110.49 80.01)
 		)
 		(stroke
 			(width 0)
@@ -10807,7 +10817,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.73 179.07) (xy 109.73 181.61)
+			(xy 110.49 179.07) (xy 110.49 181.61)
 		)
 		(stroke
 			(width 0)
@@ -11147,7 +11157,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.73 138.43) (xy 109.73 140.97)
+			(xy 110.49 138.43) (xy 110.49 140.97)
 		)
 		(stroke
 			(width 0)
@@ -11396,7 +11406,7 @@
 		(uuid "58548835-51ca-4826-b377-afe4903ee1df")
 	)
 	(label "LED_K"
-		(at 123.95 181.61 270)
+		(at 123.19 181.61 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11406,7 +11416,7 @@
 		(uuid "590914f1-3dc4-4003-898a-a8143c0040d5")
 	)
 	(label "LED_K"
-		(at 123.95 140.97 270)
+		(at 123.19 140.97 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11446,7 +11456,7 @@
 		(uuid "6147026b-ea4c-49b9-804c-ce7dd05810b2")
 	)
 	(label "LED_A1"
-		(at 109.73 80.01 270)
+		(at 110.49 80.01 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11456,7 +11466,7 @@
 		(uuid "68899299-1a9e-44fe-af24-0b87b570f51b")
 	)
 	(label "LED_A4"
-		(at 109.73 181.61 270)
+		(at 110.49 181.61 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11476,7 +11486,7 @@
 		(uuid "74c9258d-af29-4734-82f6-5e567ab62a83")
 	)
 	(label "LED_K"
-		(at 123.95 80.01 270)
+		(at 123.19 80.01 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11556,7 +11566,7 @@
 		(uuid "96279df6-e663-4f74-95c3-7df86f00a6ab")
 	)
 	(label "LED_A3"
-		(at 109.73 39.37 270)
+		(at 110.49 39.37 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11716,7 +11726,7 @@
 		(uuid "d700ee3e-0d39-4dd8-8561-a260792bc91b")
 	)
 	(label "LED_A2"
-		(at 109.73 140.97 270)
+		(at 110.49 140.97 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11766,7 +11776,7 @@
 		(uuid "f3bee8c9-2061-4a9c-9491-db2023f1e5b2")
 	)
 	(label "LED_K"
-		(at 123.95 39.37 270)
+		(at 123.19 39.37 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13699,7 +13709,7 @@
 			)
 		)
 		(property "Footprint" "New_XIAO_Series_Footprints.petty:XIAO_ESP32S3_FlexyPin"
-			(at 15.24 0 0)
+			(at 2.794 -17.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18860,7 +18870,7 @@
 	)
 	(symbol
 		(lib_id "max:Y1")
-		(at 19.05 2.54 0)
+		(at 21.59 1.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18870,7 +18880,7 @@
 		(dnp no)
 		(uuid "d9342cca-f199-4138-a1f7-8c5edf571294")
 		(property "Reference" "Y1"
-			(at 344.17 142.49 0)
+			(at 346.71 141.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18880,7 +18890,7 @@
 			)
 		)
 		(property "Value" "32.768kHz CMOS 3V3"
-			(at 344.17 145.29 0)
+			(at 346.71 144.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18890,7 +18900,7 @@
 			)
 		)
 		(property "Footprint" "Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm.petty:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
-			(at 19.05 2.54 0)
+			(at 21.59 1.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18901,7 +18911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 2.54 0)
+			(at 21.59 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18911,7 +18921,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 19.05 2.54 0)
+			(at 21.59 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

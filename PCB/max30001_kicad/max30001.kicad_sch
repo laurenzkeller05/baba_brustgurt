@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "MAX30001 EKG + BioZ Brustgurt")
-		(date "2026-11-29")
-		(rev "0.5 ungetestet")
+		(date "2026-11-30")
+		(rev "0.6 ungetestet")
 	)
 	(lib_symbols
 		(symbol "max:+1V8"
@@ -9037,7 +9037,7 @@
 	)
 	(text "Elektroden-Frontend mit USB-Sperre (K1-K4) und 2/4-Elektroden-Wahl"
 		(exclude_from_sim no)
-		(at 20.32 7.62 0)
+		(at 134.874 17.272 0)
 		(effects
 			(font
 				(size 2.5 2.5)
@@ -9079,6 +9079,17 @@
 		)
 		(uuid "ab31b4e7-9342-4576-a7f0-96fed6915895")
 	)
+	(text "JP7 Takt:\n1-2 = Y1 (Standard)\n2-3 = ESP D2\nnie alle drei"
+		(exclude_from_sim no)
+		(at 320.04 145.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae6a522f-95f4-4c31-a368-89f1ba0bda61")
+	)
 	(text "2EL"
 		(exclude_from_sim no)
 		(at 165.61 62.48 0)
@@ -9092,7 +9103,7 @@
 	)
 	(text "JP1/JP2: 1-2 = 2 Elektroden, 2-3 = 4 Elektroden.  JP3-JP6 am Menschen IMMER OFFEN."
 		(exclude_from_sim no)
-		(at 20.32 13.21 0)
+		(at 135.382 21.082 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -9227,7 +9238,7 @@
 		(uuid "9de7f8af-2455-41bf-9f3a-275d60ab909c")
 	)
 	(junction
-		(at 365.76 147.32)
+		(at 365.76 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0d51f13-170a-4110-b97b-78162e1fbfa8")
@@ -9359,10 +9370,6 @@
 		(uuid "f7f53fd9-1add-4534-bd86-b0bed73c2251")
 	)
 	(no_connect
-		(at 431.8 121.92)
-		(uuid "1e74ca86-f550-4e62-9de1-aa45cac359d0")
-	)
-	(no_connect
 		(at 431.8 127)
 		(uuid "6999e02a-8cec-4c3f-a7be-5f0476e968d1")
 	)
@@ -9400,7 +9407,17 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 152.4) (xy 365.76 152.4)
+			(xy 314.96 144.78) (xy 314.96 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a76a409-ad3c-4846-bec0-67b1bf9302b2")
+	)
+	(wire
+		(pts
+			(xy 359.41 154.94) (xy 365.76 154.94)
 		)
 		(stroke
 			(width 0)
@@ -9500,16 +9517,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 139.7) (xy 365.76 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1354d481-0b04-4169-932b-2f8f54d59a5b")
-	)
-	(wire
-		(pts
 			(xy 391.16 251.46) (xy 391.16 254)
 		)
 		(stroke
@@ -9560,6 +9567,16 @@
 	)
 	(wire
 		(pts
+			(xy 431.8 121.92) (xy 434.34 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a3d1913-9727-47ae-b742-09f27c0c1a0c")
+	)
+	(wire
+		(pts
 			(xy 274.32 193.04) (xy 274.32 200.66)
 		)
 		(stroke
@@ -9597,6 +9614,16 @@
 			(type default)
 		)
 		(uuid "1d88d8d7-1566-4e00-8718-b431155ff7c6")
+	)
+	(wire
+		(pts
+			(xy 314.96 132.08) (xy 317.5 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2029ffd1-3704-4b31-82fc-9709acbda101")
 	)
 	(wire
 		(pts
@@ -9820,16 +9847,6 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 127) (xy 314.96 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "467c1bb2-2538-4d0c-8c93-88cde7af75ad")
-	)
-	(wire
-		(pts
 			(xy 386.08 342.9) (xy 398.78 342.9)
 		)
 		(stroke
@@ -9837,6 +9854,16 @@
 			(type default)
 		)
 		(uuid "479bb0d6-2559-4a54-b906-1db3e7b6a1dd")
+	)
+	(wire
+		(pts
+			(xy 365.76 139.7) (xy 365.76 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ca42fa-1985-40da-9028-fd385315f702")
 	)
 	(wire
 		(pts
@@ -9890,7 +9917,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 147.32) (xy 365.76 147.32)
+			(xy 359.41 149.86) (xy 365.76 149.86)
 		)
 		(stroke
 			(width 0)
@@ -9910,7 +9937,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 165.1) (xy 365.76 165.1)
+			(xy 359.41 167.64) (xy 365.76 167.64)
 		)
 		(stroke
 			(width 0)
@@ -9947,6 +9974,16 @@
 			(type default)
 		)
 		(uuid "59bd707e-6123-4824-ac15-54925c6cbe46")
+	)
+	(wire
+		(pts
+			(xy 309.88 127) (xy 299.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ae41834-7edd-4392-a554-6c8ec808fd1e")
 	)
 	(wire
 		(pts
@@ -10180,16 +10217,6 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 165.1) (xy 365.76 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76e1c4f9-5b2b-45af-8413-4a6d0ce59019")
-	)
-	(wire
-		(pts
 			(xy 162.56 132.08) (xy 172.72 132.08)
 		)
 		(stroke
@@ -10217,16 +10244,6 @@
 			(type default)
 		)
 		(uuid "780cdc01-c7ae-406e-8370-3614321ecea9")
-	)
-	(wire
-		(pts
-			(xy 365.76 147.32) (xy 365.76 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79bba594-9496-4dce-a7b0-11e934450261")
 	)
 	(wire
 		(pts
@@ -10297,6 +10314,16 @@
 			(type default)
 		)
 		(uuid "7d6901e4-ef1f-44ef-86b7-299e16ec5fe0")
+	)
+	(wire
+		(pts
+			(xy 309.88 139.7) (xy 309.88 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d9237bf-59ef-4c7f-8732-2c90fabc1ef1")
 	)
 	(wire
 		(pts
@@ -10500,6 +10527,16 @@
 	)
 	(wire
 		(pts
+			(xy 314.96 154.94) (xy 328.93 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94a12661-fa75-449d-867c-f626a8b57e0c")
+	)
+	(wire
+		(pts
 			(xy 347.98 254) (xy 347.98 261.62)
 		)
 		(stroke
@@ -10517,16 +10554,6 @@
 			(type default)
 		)
 		(uuid "9670bfda-e311-4aed-88c0-884d027cb8e2")
-	)
-	(wire
-		(pts
-			(xy 314.96 152.4) (xy 325.12 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "967755b6-0b2f-4891-a205-57bfb276c4a2")
 	)
 	(wire
 		(pts
@@ -10607,6 +10634,16 @@
 			(type default)
 		)
 		(uuid "a2d60410-8a2b-4a5b-bec0-26a8a151ca71")
+	)
+	(wire
+		(pts
+			(xy 314.96 134.62) (xy 314.96 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e6e2ce-f1a2-494a-9587-3c0c072b911a")
 	)
 	(wire
 		(pts
@@ -10827,16 +10864,6 @@
 			(type default)
 		)
 		(uuid "c5e8476e-32d0-4962-89ee-0d2d8b131f5d")
-	)
-	(wire
-		(pts
-			(xy 299.72 127) (xy 314.96 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c92532db-6e2d-4375-99a4-7220be9bbd9d")
 	)
 	(wire
 		(pts
@@ -11277,6 +11304,16 @@
 			(justify left bottom)
 		)
 		(uuid "1c826837-2dbf-4c93-85c1-fd6cf813acd1")
+	)
+	(label "FCLK_ESP"
+		(at 317.5 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f599833-8ed0-48fd-a765-2fd0847ea6fd")
 	)
 	(label "CAPP"
 		(at 210.82 91.44 0)
@@ -11758,6 +11795,16 @@
 		)
 		(uuid "f906e46a-a553-41a0-b140-1efd526862e6")
 	)
+	(label "FCLK_ESP"
+		(at 434.34 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "faa3c35a-7808-4bc0-baf6-0c5c34b0c501")
+	)
 	(label "AFE_MOSI"
 		(at 314.96 81.28 0)
 		(effects
@@ -12000,6 +12047,90 @@
 			(project "max30001"
 				(path "/a5309fe1-731c-41fa-b2e7-4ff2e0ac922f"
 					(reference "#PWR35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "max:JP1")
+		(at 314.96 139.7 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a89b10a-918a-48e8-a21c-face2590e975")
+		(property "Reference" "JP7"
+			(at 319.02 136.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Taktwahl"
+			(at 319.02 143 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 314.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "534812dd-3de9-4e00-acdd-718484d8f894")
+		)
+		(pin "2"
+			(uuid "5c2dfbe2-03ba-4f37-82c4-f23fbfe9ae64")
+		)
+		(pin "3"
+			(uuid "b318e127-99f5-4d03-bd4b-c674c3dd104e")
+		)
+		(instances
+			(project "max30001"
+				(path "/a5309fe1-731c-41fa-b2e7-4ff2e0ac922f"
+					(reference "JP7")
 					(unit 1)
 				)
 			)
@@ -13569,6 +13700,7 @@
 		)
 		(property "Footprint" "New_XIAO_Series_Footprints.petty:XIAO_ESP32S3_FlexyPin"
 			(at 15.24 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18728,7 +18860,7 @@
 	)
 	(symbol
 		(lib_id "max:Y1")
-		(at 15.24 0 0)
+		(at 19.05 2.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18738,7 +18870,7 @@
 		(dnp no)
 		(uuid "d9342cca-f199-4138-a1f7-8c5edf571294")
 		(property "Reference" "Y1"
-			(at 340.36 139.95 0)
+			(at 344.17 142.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18748,7 +18880,7 @@
 			)
 		)
 		(property "Value" "32.768kHz CMOS 3V3"
-			(at 340.36 142.75 0)
+			(at 344.17 145.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18757,8 +18889,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 15.24 0 0)
+		(property "Footprint" "Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm.petty:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
+			(at 19.05 2.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18769,7 +18901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 15.24 0 0)
+			(at 19.05 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18779,7 +18911,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 15.24 0 0)
+			(at 19.05 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

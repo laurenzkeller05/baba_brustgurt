@@ -1,0 +1,15 @@
+# Python-Umgebung am Laptop
+.venv/
+
+# macOS
+.DS_Store
+
+# Automatisch erzeugte Python-Dateien
+__pycache__/
+*.pyc
+
+# MicroPython-Firmware zum Flashen
+*.bin
+
+# Passwörter (z. B. WLAN), nie auf GitHub
+secrets.py

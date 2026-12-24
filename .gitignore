@@ -13,3 +13,6 @@ __pycache__/
 
 # Passwörter (z. B. WLAN), nie auf GitHub
 secrets.py
+
+# Persönliche Lernnotizen
+lernen/

@@ -14,7 +14,7 @@ Immer nur die zwei Stifte **derselben** Beschriftung verbinden. Umstecken nur oh
 |---|---|---|---|
 | J_ECGN / J_ECGP | Chip-Pin ECGN/ECGP ↔ Buchse C_ECGN/C_ECGP | gesteckt | gesteckt |
 | J_BIP / J_BIN | Chip-Pin BIP/BIN ↔ Buchse C_BIP/C_BIN | gesteckt | gesteckt |
-| J_DRVP / J_DRVN | Chip-Pin DRVP/DRVN ↔ Buchse C_DRVP/C_DRVN | offen | offen |
+| J_DRVP / J_DRVN | Chip-Pin DRVP/DRVN ↔ Buchse C_DRVP/C_DRVN | offen | egal, solange C_DRVP/C_DRVN leer sind (Foto 2026-12-26: gesteckt) |
 | DP_BP / DN_BN | DRVP ↔ BIP, DRVN ↔ BIN (Messstrom auf die Messleitung) | gesteckt | gesteckt |
 | **EP_BP / EN_BN** | ECGP ↔ BIP, ECGN ↔ BIN (EKG und BioZ teilen Elektroden) | offen | **gesteckt** |
 | RP / RN | 100-Ω-Testwiderstand R28 zwischen BIP und BIN | offen | **offen** |

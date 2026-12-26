@@ -1,6 +1,7 @@
 # 03: Bioimpedanz (BioZ) vom MAX30001 (EV-Kit) mit dem XIAO ESP32-S3 lesen (MicroPython)
 #
-# MODUS "cal":     eingebauter Testwiderstand (RMOD BIST, nominal 1000 Ohm). Kein Strom an den Elektroden.
+# MODUS "cal":     eingebauter Testwiderstand (RMOD BIST, nominal 1000 Ohm). Elektroden trotzdem abnehmen:
+#                  Der Testwiderstand liegt an DRVP/DRVN, die Buchsen sind darüber evtl. mit verbunden.
 #                  Wie der GUI-Selbsttest (data/evkit_gui/selbsttest_2026-12-25/max30001-bioz-selftest.csv: 927,7 Ohm).
 # MODUS "koerper": 8 uA bei ca. 80 kHz durch die Elektroden an C_ECGP/C_ECGN (Jumper EP_BP, EN_BN, DP_BP, DN_BN).
 #                  Nur mit Laptop auf Akku (Sicherheitsliste in PLAN.md).
@@ -106,7 +107,7 @@ def fifo_auslesen(n):
             return n
         if btag == 0b110:               # FIFO leer
             return n
-        roh = roh_aus_wort(w)           # BTAG 001/011: außerhalb des Messbereichs (z. B. Elektrode lose)
+        roh = roh_aus_wort(w)           # BTAG 001/011: außerhalb des Messbereichs (meldet der Chip nur mit EN_BLOFF)
         print("{},{},{:.2f},{}".format(n, roh, roh * OHM_PRO_LSB, btag))
         n += 1
         if btag in (0b010, 0b011):      # das war der letzte Wert

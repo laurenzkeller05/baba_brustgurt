@@ -75,7 +75,7 @@ Fehlersuche 2026-12-25 (Prüfspitze an D2, mit dem ESP gemessen):
 - Spannungen: OVDD ≥ 3,1 V (Grenze des ESP-ADC), AVDD und DVDD ca. 1,8 V. LEDs an FTHR und EV-Kit leuchten.
 - MISO bleibt LOW, auch mit Pull-up im ESP und CSB HIGH (zuletzt gemessen). Laut Datenblatt ist SDO bei CSB HIGH hochohmig.
   Möglich: Pull-down auf der SDO-Leitung (R15–R17 über `P_DOWN`, im Handbuch „DNI“, unser Kit weicht aber schon bei den Jumpern ab).
-- `P_DOWN` abgezogen: keine Änderung.
+- `P_DOWN` abgezogen: keine Änderung. Geklärt am 2026-12-26: Der Jumper legt R15 (SDO), R16 (SDI), R17 (SCLK) an GND, diese Widerstände sind aber nicht bestückt (Schaltplan „DNI“, leere Lötflächen auf dem Foto). Er bewirkt nichts.
 - SDO-Kabel am EV-Kit abgezogen: D9 lässt sich wieder hoch- und runterziehen → ESP-Seite in Ordnung.
 - Stromlos piept J_SDO (alle 3 Stifte) und die SDO-Schleife nicht gegen GND → kein Kurzschluss auf dem Board.
 - Folgerung: Mit Strom zieht der Chip SDO selbst auf LOW, auch bei CSB HIGH (laut Datenblatt sollte SDO dann hochohmig sein).

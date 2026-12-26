@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="Arial, Helvetica, sans-serif" font-size="11">
+  <title>Blockschaltbild Brustgurt (Platine, ohne USB-Sperre)</title>
+  <rect width="1000" height="660" fill="#ffffff"/>
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#222">Brustgurt: Blockschaltbild der Platine (Stand 2026-12-26, ohne USB-Sperre)</text>
+
+  <!-- Elektroden -->
+  <rect x="20" y="130" width="150" height="70" rx="6" fill="#fdeee8" stroke="#c0502a"/>
+  <text x="95" y="154" text-anchor="middle" font-weight="bold" font-size="12" fill="#7a2e14">J1 Elektroden</text>
+  <text x="95" y="172" text-anchor="middle" fill="#7a2e14">E+ / E− (2 Elektroden)</text>
+  <text x="95" y="188" text-anchor="middle" fill="#7a2e14">EKG + BioZ gemeinsam</text>
+  <line x1="170" y1="165" x2="200" y2="165" stroke="#444" stroke-width="1.5"/>
+
+  <!-- Frontend -->
+  <rect x="200" y="90" width="250" height="240" rx="6" fill="#fff8e6" stroke="#b07a10"/>
+  <text x="325" y="112" text-anchor="middle" font-weight="bold" font-size="12" fill="#6b4a05">Frontend</text>
+  <text x="212" y="136" fill="#6b4a05">BioZ-Messweg (BIP/BIN):</text>
+  <text x="212" y="151" fill="#6b4a05">200 Ω + 1 kΩ pulsfest, 47 pF / 10 pF</text>
+  <text x="212" y="177" fill="#6b4a05">EKG-Zweig (ECGP/ECGN):</text>
+  <text x="212" y="192" fill="#b02020">200 kΩ, 2 nF / 10 pF (neu)</text>
+  <text x="212" y="218" fill="#6b4a05">BioZ-Strom (DRVP/DRVN):</text>
+  <text x="212" y="233" fill="#b02020">200 Ω + 1 kΩ, dann 47 nF, eigener Zweig</text>
+  <text x="212" y="259" fill="#b02020">ab der Elektrode (R6–R9), fest 2 Elektroden</text>
+  <text x="212" y="285" fill="#6b4a05">Lead Bias intern, kein Body Bias</text>
+  <text x="212" y="300" fill="#6b4a05">(VCM nur mit Kondensator)</text>
+  <line x1="450" y1="180" x2="490" y2="180" stroke="#444" stroke-width="1.5"/>
+
+  <!-- Takt und Regler -->
+  <rect x="490" y="40" width="90" height="36" rx="6" fill="#eef0fb" stroke="#4a46a8"/>
+  <text x="535" y="55" text-anchor="middle" fill="#26215c">Y1 Oszillator</text>
+  <text x="535" y="69" text-anchor="middle" fill="#26215c">32,768 kHz</text>
+  <rect x="600" y="40" width="90" height="36" rx="6" fill="#eef0fb" stroke="#4a46a8"/>
+  <text x="645" y="55" text-anchor="middle" fill="#26215c">U4 Regler</text>
+  <text x="645" y="69" text-anchor="middle" fill="#26215c">3,3 V → 1,8 V</text>
+  <line x1="535" y1="76" x2="535" y2="90" stroke="#444" stroke-width="1.5"/>
+  <line x1="645" y1="76" x2="645" y2="90" stroke="#444" stroke-width="1.5"/>
+
+  <!-- MAX30001 -->
+  <rect x="490" y="90" width="200" height="240" rx="6" fill="#e6f4ee" stroke="#1d7a5a" stroke-width="1.5"/>
+  <text x="590" y="114" text-anchor="middle" font-weight="bold" font-size="14" fill="#0b4a35">U1 MAX30001</text>
+  <text x="590" y="132" text-anchor="middle" fill="#0b4a35">WLP30, 2,7 × 2,9 mm</text>
+  <text x="502" y="164" fill="#0b4a35">ECGP / ECGN (EKG)</text>
+  <text x="502" y="184" fill="#0b4a35">BIP / BIN (BioZ messen)</text>
+  <text x="502" y="204" fill="#0b4a35">DRVP / DRVN (BioZ Strom)</text>
+  <text x="502" y="236" fill="#0b4a35">AVDD / DVDD 1,8 V</text>
+  <text x="502" y="256" fill="#0b4a35">OVDD 3,3 V</text>
+  <text x="502" y="276" fill="#0b4a35">FCLK 32,768 kHz</text>
+
+  <!-- Bauteile am Chip -->
+  <line x1="590" y1="330" x2="590" y2="350" stroke="#444" stroke-width="1.5"/>
+  <rect x="450" y="350" width="280" height="110" rx="6" fill="#f3f3f3" stroke="#777"/>
+  <text x="590" y="369" text-anchor="middle" font-weight="bold" font-size="12" fill="#333">direkt an U1</text>
+  <text x="462" y="387" fill="#333">CAPP–CAPN 1 µF X7R 25 V (EKG-Hochpass)</text>
+  <text x="462" y="402" fill="#333">RBIAS 324 kΩ 0,1 % (EXT_RBIAS = 1)</text>
+  <text x="462" y="417" fill="#333">VBG 1 µF · VREF 10 µF · VCM 10 µF</text>
+  <text x="462" y="432" fill="#333">CPLL 1 nF C0G</text>
+  <text x="462" y="447" fill="#333">AVDD, DVDD, OVDD: 10 µF + 100 nF</text>
+
+  <!-- SPI -->
+  <g stroke="#444" stroke-width="1.2">
+    <line x1="690" y1="164" x2="750" y2="164"/>
+    <line x1="690" y1="184" x2="750" y2="184"/>
+    <line x1="690" y1="204" x2="750" y2="204"/>
+    <line x1="690" y1="224" x2="750" y2="224"/>
+    <line x1="690" y1="244" x2="750" y2="244"/>
+    <line x1="690" y1="264" x2="750" y2="264"/>
+  </g>
+  <text x="720" y="156" text-anchor="middle" fill="#444">SPI</text>
+
+  <!-- XIAO -->
+  <rect x="750" y="90" width="230" height="240" rx="6" fill="#e8f1fb" stroke="#185fa5" stroke-width="1.5"/>
+  <text x="865" y="114" text-anchor="middle" font-weight="bold" font-size="14" fill="#0c447c">U2 XIAO ESP32-S3</text>
+  <text x="865" y="132" text-anchor="middle" fill="#0c447c">WLAN, lädt den Akku über USB-C</text>
+  <g fill="#0c447c">
+    <text x="762" y="168">SCLK  D8 (GPIO7)</text>
+    <text x="762" y="188">MISO  D9 (GPIO8)</text>
+    <text x="762" y="208">MOSI  D10 (GPIO9)</text>
+    <text x="762" y="228">CSB  D3 (GPIO4)</text>
+    <text x="762" y="248">INTB  D0 (GPIO1), Push-Pull</text>
+    <text x="762" y="268">INT2B  D1 (GPIO2)</text>
+    <text x="762" y="294">I2C: SDA D4 · SCL D5</text>
+    <text x="762" y="312">3V3 → U4, OVDD, Y1, Module</text>
+  </g>
+  <text x="865" y="62" text-anchor="middle" font-weight="bold" font-size="12" fill="#0c447c">WLAN → Laptop (CSV)</text>
+  <line x1="865" y1="70" x2="865" y2="90" stroke="#444" stroke-width="1.5"/>
+
+  <!-- I2C-Module -->
+  <line x1="865" y1="330" x2="865" y2="360" stroke="#444" stroke-width="1.5"/>
+  <line x1="782" y1="360" x2="947" y2="360" stroke="#444" stroke-width="1.5"/>
+  <text x="752" y="352" fill="#444">GND, 3V3, SDA, SCL</text>
+  <rect x="750" y="375" width="65" height="44" rx="6" fill="#ffffff" stroke="#185fa5"/>
+  <text x="782" y="393" text-anchor="middle" fill="#0c447c">J3 IMU</text>
+  <text x="782" y="408" text-anchor="middle" fill="#0c447c">0x6A</text>
+  <rect x="832" y="375" width="65" height="44" rx="6" fill="#ffffff" stroke="#185fa5"/>
+  <text x="865" y="393" text-anchor="middle" fill="#0c447c">J4 GPS</text>
+  <text x="865" y="408" text-anchor="middle" fill="#0c447c">0x10</text>
+  <rect x="914" y="375" width="66" height="44" rx="6" fill="#ffffff" stroke="#185fa5"/>
+  <text x="947" y="393" text-anchor="middle" fill="#0c447c">J5 Akku-IC</text>
+  <text x="947" y="408" text-anchor="middle" fill="#0c447c">0x36</text>
+  <line x1="782" y1="360" x2="782" y2="375" stroke="#444" stroke-width="1.5"/>
+  <line x1="865" y1="360" x2="865" y2="375" stroke="#444" stroke-width="1.5"/>
+  <line x1="947" y1="360" x2="947" y2="375" stroke="#444" stroke-width="1.5"/>
+
+  <!-- Akku -->
+  <line x1="947" y1="419" x2="947" y2="450" stroke="#444" stroke-width="1.5"/>
+  <rect x="860" y="450" width="120" height="44" rx="6" fill="#fdeee8" stroke="#c0502a"/>
+  <text x="920" y="468" text-anchor="middle" fill="#7a2e14">LiPo 3,7 V</text>
+  <text x="920" y="483" text-anchor="middle" fill="#7a2e14">mit Schutzschaltung</text>
+
+  <polyline points="925,419 925,434 740,434 740,320 750,320" fill="none" stroke="#c0502a" stroke-width="1.5"/>
+  <text x="748" y="448" fill="#7a2e14">Akku → BAT-Pads</text>
+
+  <!-- Hinweise -->
+  <rect x="20" y="530" width="960" height="113" rx="6" fill="#ffffff" stroke="#999"/>
+  <text x="32" y="551" font-weight="bold" font-size="12" fill="#333">Hinweise</text>
+  <text x="32" y="570" fill="#333">· Am Körper nur Akku + WLAN. USB-C nur zum Laden und Flashen: mechanisch sperren (Buchse nur erreichbar, wenn die Elektroden abgezogen sind).</text>
+  <text x="32" y="587" fill="#333">· USB-Sperre aus Rev 0.4/0.5 (K1–K4, Q2, Q3, D1, R10–R17, JP3–JP6) sowie J2, JP1, JP2 entfallen: mit dem Team abstimmen.</text>
+  <text x="32" y="604" fill="#333">· MOSI auf D10 gilt für die Platine. Im Testaufbau mit dem EV-Kit liegt MOSI auf D2.</text>
+  <text x="32" y="621" fill="#333">· Akkustrom: LiPo → JST-PH am MAX17048-Modul → zweiter JST-PH → BAT-Pads des XIAO. J5 selbst ist nur I2C. Polarität vorher messen.</text>
+  <text x="32" y="638" fill="#b02020">· Rot: Abweichung vom Entwurf Rev 0.5, Begründung in UEBERGABE.md.</text>
+</svg>

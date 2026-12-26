@@ -1,4 +1,8 @@
 # MAX30001 + XIAO ESP32S3: Schaltplanentwurf Rev 0.5 (ungetestet)
+
+> **Stand 2026-12-26:** Abgleich mit Datenblatt Abb. 17a und EV-Kit, getestete Registerwerte und geplante Änderungen
+> (USB-Sperre und JP1/JP2 entfallen, EKG-Filter 200k/2nF neu, BioZ-Strom über R6–R9 an die Elektrode, R5 in 0603) stehen in [UEBERGABE.md](UEBERGABE.md). Dieses Dokument beschreibt noch Rev 0.5.
+
 Öffnen: max30001.kicad_pro (Format KiCad 8). Rev 0.5: gezeichnete Leitungen. Einige Verbindungen zwischen den Blöcken laufen über gleichnamige Labels
 (LED_A1 bis LED_A4, LED_K, USB_5V) und Versorgungssymbole (GND, +3V3, +1V8). Verbindungen wie in Rev 0.4.
 
@@ -21,11 +25,12 @@
 - Von mir abgeleitet: Anordnung des Frontends (200R, 1k, 47pF, 10pF). Ich hatte nur den Text des Datenblatts,
   nicht die Zeichnungen. Bitte mit Abb. 17a, Abb. 12 und Abb. 18 vergleichen.
   Abb. 17a nennt außerdem 200k und 2nF, deren Anschluss aus dem Text nicht hervorgeht; sie fehlen hier.
+  → Inzwischen geklärt: Abb. 17a zeigt einen eigenen EKG-Zweig, siehe UEBERGABE.md Punkt 4a.
 - Weggelassen: optionaler Body-Bias über VCM (wäre eine dritte Elektrode). Dafür internen Lead-Bias aktivieren.
 - Eigene Wahl (nicht aus dem MAX30001-Datenblatt): 1,8-V-Regler, Oszillator, Stecker. XIAO-GPIOs laut Seeed-Wiki.
   Pinbelegung von U4 und Y1 sowie die Padnummern 1 bis 14 von U2 stammen nicht aus abgerufenen Datenblättern: unbedingt prüfen.
 
-## USB-Sperre (neu in Rev 0.4)
+## USB-Sperre (neu in Rev 0.4, entfällt laut Entscheidung vom 2026-12-26, siehe UEBERGABE.md)
 - K1 bis K4 (AQY221N2S) liegen zwischen den 1k-Widerstaenden und den Messknoten bzw. JP1/JP2.
 - Akkubetrieb: Q2 leitet, K1 bis K4 sind angesteuert, D1 leuchtet. 5 V am XIAO-Pin 5V: Q3 sperrt Q2, alles aus.
 - D1 zeigt nur die Ansteuerung. Ein defekter Kontakt wird nicht erkannt.
@@ -40,14 +45,14 @@
 - Zusatzverbrauch grob 20 bis 25 mA, solange die Elektroden freigegeben sind (berechnet, nicht gemessen).
 - ESD: Festigkeit der PhotoMOS prüfen. Die ESD-Angabe des MAX30001 gilt nicht automatisch für diese Schaltung.
 
-## Test vor dem ersten Einsatz (ohne Person, JP3 bis JP6 offen)
+## Test vor dem ersten Einsatz (nur Rev 0.5 mit USB-Sperre; ohne Person, JP3 bis JP6 offen)
 1. Akku: D1 an. Widerstand/Signal mit Testwiderstand messbar.
 2. USB anstecken: D1 aus. Spannung an USB_SENSE ca. 3,4 V, EN_GATE nahe 0 V.
 3. Trennung jedes PhotoMOS stromlos bzw. mit Testaufbau einzeln prüfen (K1 bis K4), nicht nur D1 ansehen.
 4. Auch mit USB-Netzteil (nur Laden) prüfen.
 5. Signalvergleich: an Testwiderständen mit JP3 bis JP6 gebrückt und offen messen, danach Brücken entfernen und kontrollieren.
 
-## 2 oder 4 Elektroden (JP1 und JP2 immer gleich setzen, nur stromlos und vom Körper getrennt umlöten)
+## 2 oder 4 Elektroden (nur Rev 0.5; JP1 und JP2 immer gleich setzen, nur stromlos und vom Körper getrennt umlöten)
 - 1-2: 2 Elektroden an J1 (Brustgurt). J2 bleibt offen.
 - 2-3: 4 Elektroden (experimentell): Strom über J2, Messung über J1.
 - Beide Jumper sind im Auslieferzustand offen: ohne Lötbrücke fließt kein BioZ-Strom.
@@ -58,9 +63,10 @@
 - I2C-Adressen: LSM6DSOX 0x6A, MAX17048 0x36, PA1010D 0x10 (diese vor Ort per I2C-Scan prüfen).
 - GPS: Antenne ist auf dem Modul, nach oben zum Himmel ausrichten. CR1220 kommt auf das GPS-Modul.
 - Akku nicht über diese Platine: Akku an einen JST-PH-Anschluss des MAX17048-Moduls, vom zweiten Anschluss
-  mit dem Kabel Adafruit 3814 an die BAT-Pads des XIAO. Polarität vorher mit dem Multimeter messen.
+  mit dem Kabel Adafruit 261 (nicht 3814, das ist die falsche Steckerseite) an die BAT-Pads des XIAO. Polarität vorher mit dem Multimeter messen.
 
 ## Firmware-Startwerte
+- Am EV-Kit getestete Registerwerte (EKG, BioZ 8 µA, INTB Push-Pull): UEBERGABE.md Abschnitt 5.
 - Pins: SCLK D8 (GPIO7), MISO D9 (GPIO8), MOSI D10 (GPIO9), CSB D3 (GPIO4), INTB D0 (GPIO1), INT2B D1 (GPIO2). SPI-Modus 0.
 - I2C: SDA D4 (GPIO5), SCL D5 (GPIO6). D2, D6, D7 sind frei.
 - Annahme: XIAO ESP32S3. Beim Sense teilt sich die SD-Karte D8 bis D10 (siehe Seeed-Wiki, Lötbrücke J3).

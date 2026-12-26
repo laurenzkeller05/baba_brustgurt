@@ -1,5 +1,5 @@
 # GPS PA1010D: Position, Uhrzeit (UTC), Anzahl Satelliten.
-# Vorlage: tests/hardware/gps_pa1010d.py (Cedi)
+# Vorlage: tests/esp_module/gps_pa1010d.py (Cedi)
 #
 # Das GPS schickt ständig Textzeilen im NMEA-Format, z. B.
 #   $GNGGA,123519.000,4807.0380,N,01131.0000,E,1,08,0.9,545.4,M,...*47

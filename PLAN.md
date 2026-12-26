@@ -55,7 +55,7 @@ Auf dem EV-Kit steuert ein eigener Controller (MAX32630FTHR) den MAX30001. Diese
 |---|---|---|
 | Takt SCLK | D8 (GPIO7) | `J_SCLK`, Pin ___ |
 | Chip → ESP (SDO / MISO) | D9 (GPIO8) | `J_SDO`, Pin ___ |
-| ESP → Chip (SDI / MOSI) | D10 (GPIO9) | `J_SDI`, Pin ___ |
+| ESP → Chip (SDI / MOSI) | D2 (GPIO3, D10 defekt) | `J_SDI`, Pin ___ |
 | Auswahl CSB | D3 (GPIO4) | `J_CSB`, Pin ___ |
 | Interrupt INTB | D0 (GPIO1) | `J_INTB`, Pin ___ |
 | Masse | GND | GND |

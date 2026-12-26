@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>MAX30001-EV-Kit: Jumper für EKG + BioZ über 2 Elektroden</title>
+<rect x="0" y="0" width="760" height="470" fill="#ffffff"/>
+<text x="30" y="28" font-size="15" font-weight="600" fill="#222">EV-Kit im Betrieb: EKG + BioZ über 2 Elektroden, ohne BB</text>
+<rect x="30" y="55" width="80" height="300" rx="6" fill="#f7f7f7" stroke="#999" stroke-width="0.8"/>
+<text x="70" y="48" font-size="12" text-anchor="middle" fill="#555">Chip MAX30001</text>
+<g font-size="12" fill="#333" text-anchor="end" dominant-baseline="central">
+<text x="102" y="80">ECGN</text><text x="102" y="130">ECGP</text><text x="102" y="180">BIP</text>
+<text x="102" y="230">BIN</text><text x="102" y="280">DRVN</text><text x="102" y="330">DRVP</text>
+</g>
+<g stroke="#888" stroke-width="1" fill="none">
+<line x1="110" y1="80" x2="500" y2="80"/><line x1="566" y1="80" x2="584" y2="80"/>
+<line x1="110" y1="130" x2="500" y2="130"/><line x1="566" y1="130" x2="584" y2="130"/>
+<line x1="110" y1="180" x2="500" y2="180"/><line x1="566" y1="180" x2="584" y2="180"/>
+<line x1="110" y1="230" x2="500" y2="230"/><line x1="566" y1="230" x2="584" y2="230"/>
+<line x1="110" y1="280" x2="500" y2="280"/><line x1="566" y1="280" x2="584" y2="280"/>
+<line x1="110" y1="330" x2="500" y2="330"/><line x1="566" y1="330" x2="584" y2="330"/>
+<line x1="140" y1="80" x2="140" y2="94"/><line x1="140" y1="116" x2="140" y2="130"/>
+<line x1="194" y1="80" x2="194" y2="144"/><line x1="194" y1="166" x2="194" y2="230"/>
+<line x1="248" y1="130" x2="248" y2="144"/><line x1="248" y1="166" x2="248" y2="180"/>
+<line x1="302" y1="180" x2="302" y2="194"/><line x1="302" y1="216" x2="302" y2="230"/>
+<line x1="356" y1="180" x2="356" y2="194"/><line x1="356" y1="216" x2="356" y2="230"/>
+<line x1="410" y1="230" x2="410" y2="244"/><line x1="410" y1="266" x2="410" y2="280"/>
+<line x1="464" y1="180" x2="464" y2="294"/><line x1="464" y1="316" x2="464" y2="330"/>
+</g>
+<g fill="#555">
+<circle cx="140" cy="80" r="3"/><circle cx="140" cy="130" r="3"/><circle cx="194" cy="80" r="3"/><circle cx="194" cy="230" r="3"/>
+<circle cx="248" cy="130" r="3"/><circle cx="248" cy="180" r="3"/><circle cx="302" cy="180" r="3"/><circle cx="302" cy="230" r="3"/>
+<circle cx="356" cy="180" r="3"/><circle cx="356" cy="230" r="3"/><circle cx="410" cy="230" r="3"/><circle cx="410" cy="280" r="3"/>
+<circle cx="464" cy="180" r="3"/><circle cx="464" cy="330" r="3"/>
+</g>
+<g font-size="12" text-anchor="middle" dominant-baseline="central">
+<g><rect x="117" y="94" width="46" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/><text x="140" y="105" fill="#555">EP_EN</text></g>
+<g><rect x="171" y="144" width="46" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="194" y="155" fill="#085041">EN_BN</text></g>
+<g><rect x="225" y="144" width="46" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="248" y="155" fill="#085041">EP_BP</text></g>
+<g><rect x="279" y="194" width="46" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/><text x="302" y="205" fill="#555">BP_BN</text></g>
+<g><rect x="333" y="194" width="46" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/><text x="356" y="205" fill="#555">RP·RN</text></g>
+<g><rect x="387" y="244" width="46" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="410" y="255" fill="#085041">DN_BN</text></g>
+<g><rect x="441" y="294" width="46" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="464" y="305" fill="#085041">DP_BP</text></g>
+<g><rect x="500" y="69" width="66" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="533" y="80" fill="#085041">J_ECGN</text></g>
+<g><rect x="500" y="119" width="66" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="533" y="130" fill="#085041">J_ECGP</text></g>
+<g><rect x="500" y="169" width="66" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="533" y="180" fill="#085041">J_BIP</text></g>
+<g><rect x="500" y="219" width="66" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/><text x="533" y="230" fill="#085041">J_BIN</text></g>
+<g><rect x="500" y="269" width="66" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/><text x="533" y="280" fill="#555">J_DRVN</text></g>
+<g><rect x="500" y="319" width="66" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/><text x="533" y="330" fill="#555">J_DRVP</text></g>
+</g>
+<g font-size="12" dominant-baseline="central">
+<text x="590" y="80" fill="#993C1D" font-weight="600">C_ECGN ← Kabel</text>
+<text x="590" y="130" fill="#993C1D" font-weight="600">C_ECGP ← Kabel</text>
+<text x="590" y="180" fill="#555">C_BIP (frei)</text>
+<text x="590" y="230" fill="#555">C_BIN (frei)</text>
+<text x="590" y="280" fill="#555">C_DRVN (frei)</text>
+<text x="590" y="330" fill="#555">C_DRVP (frei)</text>
+</g>
+<rect x="30" y="378" width="46" height="22" rx="4" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="86" y="389" font-size="12" fill="#333" dominant-baseline="central">gesteckt</text>
+<rect x="170" y="378" width="46" height="22" rx="4" fill="#f3f3f3" stroke="#888" stroke-dasharray="3 2"/>
+<text x="226" y="389" font-size="12" fill="#333" dominant-baseline="central">offen</text>
+<text x="300" y="389" font-size="12" fill="#333" dominant-baseline="central">Punkt = verbunden, Kreuzung ohne Punkt = nicht verbunden</text>
+<text x="30" y="425" font-size="12" fill="#555">RP·RN = 100-Ω-Testwiderstand R28 zwischen BIP und BIN (nur für den Test ohne Körper stecken).</text>
+<text x="30" y="445" font-size="12" fill="#555">C_BB (Body Bias, dritte Elektrode) nicht benutzt. Lage der Querverbindungen (chipseitig) aus dem Handbuch erschlossen.</text>
+</svg>

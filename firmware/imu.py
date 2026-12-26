@@ -1,5 +1,5 @@
 # IMU LSM6DSOX: Beschleunigung (m/s²), Drehrate (°/s) und Temperatur.
-# Vorlage: tests/hardware/imu_lsm6dsox.py (Cedi)
+# Vorlage: tests/esp_module/imu_lsm6dsox.py (Cedi)
 import struct
 
 # Register-Adressen aus dem Datenblatt

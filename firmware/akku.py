@@ -1,5 +1,5 @@
 # Akkustand MAX17048: Spannung, Ladezustand in %, Lade-/Entladerate.
-# Vorlage: tests/hardware/akku_max17048.py (Cedi)
+# Vorlage: tests/esp_module/akku_max17048.py (Cedi)
 # Achtung: Der Chip wird vom LiPo versorgt. Ohne Akku antwortet er nicht.
 
 REG_VCELL = 0x02     # Zellspannung, 78,125 µV pro Schritt
